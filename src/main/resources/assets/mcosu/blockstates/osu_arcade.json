@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "mcosu:block/osu_arcade"
+    },
+    "facing=east": {
+      "model": "mcosu:block/osu_arcade",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "mcosu:block/osu_arcade",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "mcosu:block/osu_arcade",
+      "y": 270
+    }
+  }
+}

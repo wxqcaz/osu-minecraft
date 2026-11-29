@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "north": "mcosu:block/osu_arcade_front",
+    "south": "mcosu:block/osu_arcade_back",
+    "east": "mcosu:block/osu_arcade_side",
+    "west": "mcosu:block/osu_arcade_side",
+    "up": "mcosu:block/osu_arcade_top",
+    "down": "mcosu:block/osu_arcade_top",
+    "particle": "mcosu:block/osu_arcade_front"
+  }
+}

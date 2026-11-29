@@ -1,0 +1,14 @@
+{
+  "block.mcosu.osu_arcade": "osu! Arcade Cabinet",
+  "item.mcosu.osu_arcade": "osu! Arcade Cabinet",
+  "item.mcosu.osu_tablet": "osu! Tablet",
+  "tooltip.mcosu.osu_tablet": "Right-click to play MC osu!",
+  "key.category.mcosu.main": "MC osu!",
+  "key.mcosu.open": "Open MC osu! Song Select",
+  "screen.mcosu.song_select": "MC osu! — Song Select",
+  "screen.mcosu.play": "MC osu!",
+  "screen.mcosu.results": "MC osu! — Results",
+  "screen.mcosu.skins": "MC osu! — Skins",
+  "screen.mcosu.paused": "Paused",
+  "screen.mcosu.failed": "Failed"
+}

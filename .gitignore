@@ -1,0 +1,34 @@
+# Gradle
+.gradle/
+build/
+out/
+
+# Loom & Minecraft run directory
+run/
+.loom-internal/
+
+# IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.classpath
+.project
+.settings/
+
+# OS / Misc
+.DS_Store
+Thumbs.db
+*.log
+hs_err_pid*.log
+*.env
+.env
+
+# User osu! beatmaps, skins & caches (never commit copyrighted assets)
+*.osz
+*.osk
+osu_beatmaps/
+osu_skins/
+.video_cache/
+.deleted_builtins.txt

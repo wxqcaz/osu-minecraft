@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "  S",
+    "IRI",
+    "DBD"
+  ],
+  "key": {
+    "S": "minecraft:stick",
+    "I": "minecraft:iron_ingot",
+    "R": "minecraft:redstone",
+    "D": "minecraft:black_dye",
+    "B": "minecraft:copper_ingot"
+  },
+  "result": {
+    "id": "mcosu:osu_tablet"
+  }
+}

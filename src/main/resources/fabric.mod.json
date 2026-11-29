@@ -1,0 +1,27 @@
+{
+	"schemaVersion": 1,
+	"id": "mcosu",
+	"version": "${version}",
+	"name": "MC osu!",
+	"description": "Play osu!standard rhythm gameplay right inside Minecraft with built-in synthesized beatmaps and custom .osu/.osz support.",
+	"authors": [
+		"MC osu! Contributors"
+	],
+	"license": "MIT",
+	"icon": "assets/mcosu/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.mcosu.McOsuMod"
+		],
+		"client": [
+			"com.mcosu.McOsuClientMod"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.19.5",
+		"minecraft": "~26.3",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
