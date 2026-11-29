@@ -1,0 +1,56 @@
+name: Release MC osu! (26.3 Fabric)
+
+on:
+  push:
+    tags:
+      - 'v*'
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: 'Release tag name'
+        required: false
+        default: 'v0.1.0-mc26.3'
+
+permissions:
+  contents: write
+
+jobs:
+  build-and-release:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Java 25 (Temurin)
+        uses: actions/setup-java@v4
+        with:
+          distribution: 'temurin'
+          java-version: '25'
+          cache: 'gradle'
+
+      - name: Build and test mod jar
+        run: |
+          sed -i 's/\r$//' gradlew
+          chmod +x gradlew
+          ./gradlew build --console=plain
+
+      - name: Publish GitHub Release ("26.3 mod")
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          INPUT_TAG: ${{ inputs.tag }}
+        run: |
+          TAG="${GITHUB_REF_NAME}"
+          if [ "${GITHUB_EVENT_NAME}" = "workflow_dispatch" ]; then
+            TAG="${INPUT_TAG:-v0.1.0-mc26.3}"
+          fi
+          JAR=$(ls build/libs/mcosu-*.jar | grep -v -- '-sources\.jar$' | head -n 1)
+          if [ -z "$JAR" ] || [ ! -f "$JAR" ]; then
+            echo "Built mod jar not found in build/libs/"
+            exit 1
+          fi
+          NOTES="MC osu! v0.1.0 for Minecraft 26.3 (Fabric Loader >=0.19.5, Fabric API 0.165.0+26.3, Java 25). Includes playable osu!standard gameplay, 5 original built-in songs, .osz/.osu import, full .osk/folder skin support, beatmap & video backgrounds, collapsible beatmapsets, 8 osu! sort modes, and safe deletion."
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            gh release upload "$TAG" "$JAR" --clobber
+          else
+            gh release create "$TAG" "$JAR" --title "26.3 mod" --notes "$NOTES"
+          fi
