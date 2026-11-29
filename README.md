@@ -1,12 +1,14 @@
-# MC osu! (`mcosu`)
+# RhythmScreen (`mcosu`)
 
-Play authentic **osu!standard** rhythm gameplay right inside a Minecraft GUI screen — complete with hit circles, smooth Bézier / Perfect-circle / Catmull / Linear sliders with ticks and reverse arrows, spinners, sub-millisecond audio-synced timing, mods, built-in original songs, and custom `.osu` / `.osz` beatmap loading!
+An unofficial rhythm game screen mod for **Minecraft 26.3 (Fabric)** featuring circle-clicking gameplay inside a Minecraft GUI screen — complete with hit circles, smooth Bézier / Perfect-circle / Catmull / Linear sliders with ticks and reverse arrows, spinners, sub-millisecond audio-synced timing, mods, 5 built-in original synthesized songs, custom `.osu` / `.osz` beatmap loading, and `.osk` / folder skin support.
+
+> **Disclaimer:** RhythmScreen is an independent, unofficial fan-made mod and is **not affiliated with, endorsed by, or sponsored by ppy Pty Ltd (osu!) or Mojang AB / Microsoft (Minecraft)**. No copyrighted beatmaps, skins, songs, or third-party game assets are included.
 
 ## Features
 - **Play anywhere in Minecraft:**
-  - **Osu Arcade Cabinet (`mcosu:osu_arcade`)** — craftable glowing arcade block you place in your base and right-click to play.
-  - **Osu Tablet (`mcosu:osu_tablet`)** — craftable handheld pen tablet you right-click from your hotbar.
-  - **Keybind:** press **`K`** (configurable in Minecraft Controls -> *MC osu!*).
+  - **RhythmScreen Arcade (`mcosu:osu_arcade`)** — craftable glowing arcade block you place in your base and right-click to play.
+  - **RhythmScreen Tablet (`mcosu:osu_tablet`)** — craftable handheld pen tablet you right-click from your hotbar.
+  - **Keybind:** press **`K`** (configurable in Minecraft Controls -> *RhythmScreen*).
   - **Client commands:** `/osu`, `/osu play <query>`, `/osu reload`, `/osu folder`, `/osu skins`.
 - **5 Built-in Original Beatmaps (Easy → Expert):** Procedurally synthesized stereo music & hitsounds + musical charts ready out of the box with zero downloads.
 - **Custom `.osu` & `.osz` Beatmap Support:** Drop `.osz` archives or `.osu` beatmap folders into `<gamedir>/osu_beatmaps/` (or drag-and-drop `.osz`/`.osu` files directly onto the Song Select screen!). Renders dimmed beatmap backgrounds (JPG/PNG), supports optional beatmap video backgrounds (`[Events]` video via `ffmpeg` on PATH, toggling cleanly in Options with graceful static-image fallback), and decodes WAV, OGG Vorbis (via LWJGL STBVorbis), and MP3 (via JLayer).
@@ -43,11 +45,10 @@ Play authentic **osu!standard** rhythm gameplay right inside a Minecraft GUI scr
 - Remove `mcosu-*.jar` from `mods/`. User beatmaps live in `<gamedir>/osu_beatmaps/`, skins in `<gamedir>/osu_skins/`, config in `<gamedir>/config/mcosu.json`, and scores in `<gamedir>/mcosu_scores.json`.
 - Client logs are located in `<gamedir>/logs/latest.log`.
 
-## Credits & Disclosure
-- Built with [Fabric](https://fabricmc.net/) and [Fabric API](https://github.com/FabricMC/fabric).
-- MP3 decoding powered by [JLayer](https://github.com/umjammer/jlayer) (`javazoom:jlayer:1.0.1`, LGPL); OGG decoding via Minecraft's bundled LWJGL `STBVorbis`.
-- All built-in beatmaps, synthesized music/hitsounds, code, and block/item pixel art are 100% original — no copyrighted osu! assets or beatmaps are included.
-- Built with AI coding agents (Antigravity swarm) following the [universal-modder](https://github.com/rehan-remade/universal-modder) workflow.
-
-## License
-MIT — see [LICENSE](LICENSE).
+## Third-Party Licenses, External Tools & Disclaimer
+- **Mod License:** MIT — see [LICENSE](LICENSE). All built-in beatmaps, synthesized music/hitsounds, code, and block/item pixel art are 100% original.
+- **Bundled Third-Party Library (LGPL-2.1):** MP3 decoding is powered by [JLayer](https://github.com/umjammer/jlayer) (`javazoom:jlayer:1.0.1`, licensed under **LGPL-2.1**, unmodified from [Maven Central](https://repo1.maven.org/maven2/javazoom/jlayer/1.0.1/)). See [THIRD_PARTY_LICENSES.txt](THIRD_PARTY_LICENSES.txt) (also bundled inside the `.jar`) for full attribution and LGPL-2.1 source availability notices.
+- **Runtime Dependencies (Unbundled):** Built with [Fabric](https://fabricmc.net/) and [Fabric API](https://github.com/FabricMC/fabric); OGG Vorbis decoding uses Minecraft 26.3's bundled LWJGL `STBVorbis`.
+- **Optional Local `ffmpeg` Subprocess:** Beatmap video backgrounds (`[Events]` videos) optionally invoke the user's pre-installed local `ffmpeg` binary on `PATH` as a read-only subprocess. RhythmScreen **never** bundles or downloads `ffmpeg` or any executable binaries; if `ffmpeg` is absent (or Video Backgrounds are toggled off in Options), beatmaps render their static background images seamlessly.
+- **Non-Affiliation:** RhythmScreen (`mcosu`) is an unofficial fan project and is not affiliated with ppy Pty Ltd (osu!) or Mojang AB / Microsoft (Minecraft).
+- **Development Credits:** Built with AI coding agents following the [universal-modder](https://github.com/rehan-remade/universal-modder) workflow.

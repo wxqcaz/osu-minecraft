@@ -2,11 +2,16 @@
 	"schemaVersion": 1,
 	"id": "mcosu",
 	"version": "${version}",
-	"name": "MC osu!",
-	"description": "Play osu!standard rhythm gameplay right inside Minecraft with built-in synthesized beatmaps and custom .osu/.osz support.",
+	"name": "RhythmScreen",
+	"description": "An unofficial rhythm game screen mod for Minecraft 26.3 supporting .osu/.osz beatmaps, .osk skins, and built-in synthesized tracks. Not affiliated with ppy Pty Ltd or Mojang.",
 	"authors": [
-		"MC osu! Contributors"
+		"wxqcaz"
 	],
+	"contact": {
+		"homepage": "https://github.com/wxqcaz/osu-minecraft",
+		"sources": "https://github.com/wxqcaz/osu-minecraft",
+		"issues": "https://github.com/wxqcaz/osu-minecraft/issues"
+	},
 	"license": "MIT",
 	"icon": "assets/mcosu/icon.png",
 	"environment": "*",

@@ -1,0 +1,52 @@
+THIRD-PARTY LICENSES AND NOTICES — RhythmScreen (mod id: mcosu)
+=================================================================
+
+RhythmScreen's own original source code, procedural beatmaps, synthesized
+audio, and pixel-art textures are licensed under the MIT License (see LICENSE).
+
+This distribution bundles the following third-party library via Fabric Loader
+Jar-in-Jar (`META-INF/jars/jlayer-1.0.1.jar`):
+
+-----------------------------------------------------------------
+1. JLayer (javazoom:jlayer:1.0.1)
+-----------------------------------------------------------------
+- License: GNU Lesser General Public License v2.1 (LGPL-2.1)
+- Copyright: JavaZOOM (1999-2008) and JLayer contributors
+- Purpose: Pure-Java MP3 audio decoding for user-supplied beatmaps & skins
+- Source Code Availability:
+  In accordance with LGPL-2.1 Section 4 / Section 6, the complete corresponding
+  source code for `javazoom:jlayer:1.0.1` is publicly available at:
+    * Maven Central: https://repo1.maven.org/maven2/javazoom/jlayer/1.0.1/
+    * Upstream GitHub mirror: https://github.com/umjammer/jlayer
+  The bundled jar (`META-INF/jars/jlayer-1.0.1.jar`) is unmodified from Maven
+  Central and may be replaced or relinked by building RhythmScreen from source:
+    * Mod source repository: https://github.com/wxqcaz/osu-minecraft
+
+LGPL-2.1 Summary Notice:
+  This library is free software; you can redistribute it and/or modify it under
+  the terms of the GNU Lesser General Public License as published by the Free
+  Software Foundation; either version 2.1 of the License, or (at your option)
+  any later version.
+
+  This library is distributed in the hope that it will be useful, but WITHOUT
+  ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS
+  FOR A PARTICULAR PURPOSE. See the GNU Lesser General Public License v2.1 for
+  more details (https://www.gnu.org/licenses/old-licenses/lgpl-2.1.html).
+
+-----------------------------------------------------------------
+2. Unbundled Runtime / Optional Dependencies (Not Shipped in JAR)
+-----------------------------------------------------------------
+- Fabric Loader & Fabric API (Apache License 2.0) — provided by Minecraft/Fabric runtime.
+- LWJGL 3 / STBVorbis / SDL3 (BSD-3-Clause / MIT / Zlib) — provided by Minecraft 26.3 runtime.
+- FFmpeg (optional external tool) — NOT bundled and NEVER downloaded automatically.
+  If `ffmpeg` is already installed on the user's system PATH and Video Backgrounds
+  are enabled in Options, RhythmScreen invokes it as a local subprocess to decode
+  user-supplied beatmap videos; otherwise it falls back to static background images.
+
+-----------------------------------------------------------------
+3. Trademark & Non-Affiliation Disclaimer
+-----------------------------------------------------------------
+RhythmScreen (`mcosu`) is an independent, unofficial fan-made mod.
+It is NOT affiliated with, endorsed by, or sponsored by ppy Pty Ltd (osu!) or
+Mojang AB / Microsoft (Minecraft). All trademarks belong to their respective owners.
+No copyrighted beatmaps, skins, songs, or game assets are included.
